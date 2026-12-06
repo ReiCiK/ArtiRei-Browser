@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src http: https: data:; style-src 'self'; script-src 'self'">
+  <title>ArtiRei Browser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="tabstrip">
+    <div id="tabs">
+      <button id="newtab" class="icon" title="Yeni sekme (Ctrl+T)" aria-label="Yeni sekme">
+        <svg viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></svg>
+      </button>
+    </div>
+    <div id="winctl">
+      <button id="wmin" class="wc" title="Küçült" aria-label="Küçült">
+        <svg viewBox="0 0 16 16"><path d="M3 8.5h10"/></svg>
+      </button>
+      <button id="wmax" class="wc" title="Ekranı kapla" aria-label="Ekranı kapla">
+        <svg class="i-max" viewBox="0 0 16 16"><path d="M3.5 3.5h9v9h-9z"/></svg>
+        <svg class="i-restore" viewBox="0 0 16 16"><path d="M6 5.5V3.5h6.5V10h-2"/><path d="M3.5 6h7v6.5h-7z"/></svg>
+      </button>
+      <button id="wclose" class="wc close" title="Kapat" aria-label="Kapat">
+        <svg viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="toolbar">
+    <button id="back" class="icon" title="Geri (Alt+Sol)" aria-label="Geri">
+      <svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg>
+    </button>
+    <button id="forward" class="icon" title="İleri (Alt+Sağ)" aria-label="İleri">
+      <svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg>
+    </button>
+    <button id="reload" class="icon" title="Yenile (Ctrl+R)" aria-label="Yenile">
+      <svg class="i-reload" viewBox="0 0 16 16"><path d="M12.5 8A4.5 4.5 0 1 1 11 4.7"/><path d="M11.7 2v3h-3"/></svg>
+      <svg class="i-stop" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+    <form id="urlform" autocomplete="off">
+      <svg class="search-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4L14 14"/></svg>
+      <input id="url" type="text" spellcheck="false" placeholder="Ara ya da adres yaz" aria-label="Adres çubuğu">
+    </form>
+    <button id="private-btn" class="icon" title="Gizli sekme (Ctrl+Shift+N)" aria-label="Gizli sekme">
+      <svg viewBox="0 0 16 16"><path d="M1.5 8s2.3-4 6.5-4 6.5 4 6.5 4-2.3 4-6.5 4-6.5-4-6.5-4z"/><circle cx="8" cy="8" r="1.8"/><path d="M3 13L13 3"/></svg>
+    </button>
+    <button id="settings-btn" class="icon" title="Ayarlar" aria-label="Ayarlar">
+      <svg viewBox="0 0 16 16"><path d="M6.65 3.29 L6.97 1.48 L9.03 1.48 L9.35 3.29 L10.38 3.71 L11.88 2.66 L13.34 4.12 L12.29 5.62 L12.71 6.65 L14.52 6.97 L14.52 9.03 L12.71 9.35 L12.29 10.38 L13.34 11.88 L11.88 13.34 L10.38 12.29 L9.35 12.71 L9.03 14.52 L6.97 14.52 L6.65 12.71 L5.62 12.29 L4.12 13.34 L2.66 11.88 L3.71 10.38 L3.29 9.35 L1.48 9.03 L1.48 6.97 L3.29 6.65 L3.71 5.62 L2.66 4.12 L4.12 2.66 L5.62 3.71Z"/><circle cx="8" cy="8" r="1.9"/></svg>
+    </button>
+    <button id="engine" class="engine" title="Arama motorunu değiştir" aria-label="Arama motorunu değiştir">
+      <span id="engine-name"></span>
+      <svg viewBox="0 0 16 16"><path d="M4 6.5l4 4 4-4"/></svg>
+    </button>
+    <div id="progress"></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

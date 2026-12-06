@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+  <title>Ayarlar</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <header>
+    <h1>Ayarlar</h1>
+    <button id="close" class="x" title="Kapat (Esc)" aria-label="Kapat">
+      <svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+  </header>
+
+  <div id="scroll">
+    <section>
+      <h2>Gizlilik</h2>
+
+      <div class="row">
+        <div class="txt"><div class="name">Reklam engelleyici</div><div class="desc">uBlock Origin filtre listeleriyle çalışır. Listeler ilk açılışta indirilir ve haftada bir yenilenir.</div></div>
+        <button class="sw" role="switch" data-key="adBlock" aria-label="Reklam engelleyici"></button>
+      </div>
+      <div class="row">
+        <div class="txt"><div class="name">Takip edilmek istemiyorum</div><div class="desc">Sitelere "beni izleme" bilgisi gönderir (Do Not Track ve Global Privacy Control).</div></div>
+        <button class="sw" role="switch" data-key="sendDnt" aria-label="Takip edilmek istemiyorum"></button>
+      </div>
+      <div class="row">
+        <div class="txt"><div class="name">Kapanırken site verilerini sil</div><div class="desc">Tarayıcıyı kapatınca çerezler ve önbellek temizlenir. Giriş yaptığın hesaplardan çıkarsın.</div></div>
+        <button class="sw" role="switch" data-key="clearOnExit" aria-label="Kapanırken site verilerini sil"></button>
+      </div>
+      <div class="row">
+        <div class="txt"><div class="name">Site verilerini şimdi sil</div><div class="desc">Çerezleri ve önbelleği hemen temizler.</div></div>
+        <button class="btn" id="clear">Sil</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Açılış</h2>
+      <div class="opts" data-key="startup" role="radiogroup" aria-label="Tarayıcı açılınca">
+        <button class="opt" role="radio" data-value="newtab"><span class="dot"></span><span class="txt"><span class="name">Yeni sekme sayfasını aç</span></span></button>
+        <button class="opt" role="radio" data-value="restore"><span class="dot"></span><span class="txt"><span class="name">Kaldığım yerden devam et</span><span class="desc">Kapattığındaki sekmeler yeniden açılır. Sekme adresleri bu bilgisayarda saklanır.</span></span></button>
+        <button class="opt" role="radio" data-value="page"><span class="dot"></span><span class="txt"><span class="name">Belirli bir sayfayı aç</span></span></button>
+      </div>
+      <input id="startup-page" type="text" spellcheck="false" placeholder="örnek: duckduckgo.com" aria-label="Açılış sayfası" hidden>
+      <div class="row">
+        <div class="txt"><div class="name">Windows açılınca başlat</div><div class="desc">Bilgisayarı açtığında ArtiRei kendiliğinden açılır.</div></div>
+        <button class="sw" role="switch" data-key="launchAtLogin" aria-label="Windows açılınca başlat"></button>
+      </div>
+    </section>
+
+    <section id="glass-sec" hidden>
+      <h2>Görünüm</h2>
+      <div class="row">
+        <div class="txt"><div class="name">Saydam yeni sekme sayfası</div><div class="desc">Yeni sekme sayfasında arkadaki pencereler bulanık görünür. Windows 11 gerekir.</div></div>
+        <button class="sw" role="switch" data-key="glass" aria-label="Saydam yeni sekme sayfası"></button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Arama motoru</h2>
+      <div class="opts" id="engines" data-key="searchEngine" role="radiogroup" aria-label="Arama motoru"></div>
+    </section>
+
+    <section>
+      <h2>Hakkında ve Lisanslar</h2>
+      <div class="row">
+        <div class="txt">
+          <div class="name">ArtiRei Browser v0.3.0</div>
+          <div class="desc">Bu yazılım açık kaynaklı Chromium (BSD Lisansı), Electron (MIT Lisansı) ve Ghostery Adblocker (MPL-2.0 Lisansı) bileşenlerini kullanmaktadır. Telif hakları ilgili geliştiricilerine aittir.</div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>

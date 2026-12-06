@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file:; style-src 'unsafe-inline'">
+  <title>Gizli sekme</title>
+  <style>
+    :root { --navy-900: #0A1128; --navy-800: #101C3D; --line: #26386E; --text: #E8ECF6; --muted: #8C99BB; --yellow: #F2C230; }
+    * { box-sizing: border-box; margin: 0; }
+    html, body { height: 100%; background: rgba(10, 17, 40, .62); color: var(--text); font: 14px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+    main { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 24px 9vh; text-align: center; }
+    .mask { width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: var(--navy-800); border: 1px solid var(--line); color: var(--yellow); }
+    .mask svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+    h1 { margin-top: 22px; font-size: 30px; font-weight: 600; }
+    p { margin-top: 12px; max-width: 460px; color: var(--muted); }
+    p.small { margin-top: 8px; font-size: 12.5px; }
+    form { position: relative; margin-top: 30px; width: min(560px, 100%); }
+    form svg { position: absolute; left: 20px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; fill: none; stroke: var(--muted); stroke-width: 1.5; pointer-events: none; }
+    form:focus-within svg { stroke: var(--yellow); }
+    input { width: 100%; height: 48px; padding: 0 22px 0 50px; background: rgba(16, 28, 61, .85); color: var(--text); border: 1px solid var(--line); border-radius: 999px; font: inherit; outline: none; }
+    input::placeholder { color: var(--muted); }
+    input:focus { border-color: var(--yellow); box-shadow: 0 0 0 1px var(--yellow); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mask"><svg viewBox="0 0 16 16"><path d="M1.5 8s2.3-4 6.5-4 6.5 4 6.5 4-2.3 4-6.5 4-6.5-4-6.5-4z"/><circle cx="8" cy="8" r="1.8"/><path d="M3 13L13 3"/></svg></div>
+    <h1>Gizli sekme</h1>
+    <p>Bu sekmede gezdiklerin kapatınca silinir: çerezler, önbellek ve giriş bilgileri bu bilgisayarda kalmaz.</p>
+    <p class="small">Gizli sekme seni internet sağlayıcından, işyerinden ya da girdiğin sitelerden saklamaz.</p>
+    <form action="" method="get">
+      <svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4L14 14"/></svg>
+      <input name="q" type="text" placeholder="Ara ya da adres yaz" autocomplete="off" aria-label="Ara">
+    </form>
+  </main>
+</body>
+</html>
