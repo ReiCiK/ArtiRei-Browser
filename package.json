@@ -1,0 +1,34 @@
+{
+  "name": "artirei-browser",
+  "productName": "ArtiRei Browser",
+  "version": "0.3.0",
+  "description": "ArtiRei Browser: gizlilik, hiz ve sade tasarim.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack:store": "electron-builder --win appx"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.5.2"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.artirei.browser",
+    "productName": "ArtiRei Browser",
+    "directories": {
+      "buildResources": "assets"
+    },
+    "win": {
+      "target": "appx",
+      "icon": "assets/icon.ico"
+    },
+    "appx": {
+      "identityName": "BURAYA_IDENTITY_NAME_YAPISTIR",
+      "publisher": "BURAYA_PUBLISHER_KODU_YAPISTIR",
+      "publisherDisplayName": "BURAYA_GELISTIRICI_ADINI_YAPISTIR"
+    }
+  }
+}
