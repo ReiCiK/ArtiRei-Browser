@@ -61,7 +61,7 @@ npm start
 
 -- İndirme --
 ### 📥 İndirme ve Kurulum
-👉 **[ArtiRei Browser v0.3.0 Setup İndir (Windows - 74.7 MB)](https://github.com)**
+👉 **[ArtiRei Browser v0.3.0 Setup İndir (Windows - 74.7 MB)](https://github.com/ReiCiK/ArtiRei-Browser/releases/)**
 
 1. Yukarıdaki indirme bağlantısına tıklayın ve **`ArtiReiBrowserSetup.exe`** dosyasını bilgisayarınıza kaydedin.
 2. İnen dosyayı çalıştırarak kurulumu tamamlayın.
@@ -69,7 +69,7 @@ npm start
 
 -- Download --
 ### 📥 Download & Installation
-👉 **[Download ArtiRei Browser v0.3.0 Setup (Windows - 74.7 MB)](https://github.com)**
+👉 **[Download ArtiRei Browser v0.3.0 Setup (Windows - 74.7 MB)](https://github.com/ReiCiK/ArtiRei-Browser/releases/)**
 
 1. Click the download link above to save **`ArtiReiBrowserSetup.exe`** to your computer.
 2. Run the installer and follow the setup wizard.
