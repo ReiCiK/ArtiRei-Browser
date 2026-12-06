@@ -63,11 +63,11 @@ npm start
 
 | İşletim Sistemi | Sürüm | İndirme Bağlantısı |
 | :--- | :--- | :--- |
-| 🪟 **Windows (64-bit)** | `v0.3.0` | 👉 **[ArtiReiBrowserSetup.exe İndir (74.7 MB)](https://github.com)** |
+| 🪟 **Windows (64-bit)** | `v0.3.0` | 👉 **[ArtiReiBrowserSetup.exe İndir (74.7 MB)](https://github.com/ReiCiK/ArtiRei-Browser/releases/)** |
 
 
 ### 📥 Download & Installation
 
 | Operating System | Version | Download Link |
 | :--- | :--- | :--- |
-| 🪟 **Windows (64-bit)** | `v0.3.0` | 👉 **[Download ArtiReiBrowserSetup.exe (74.7 MB)](https://github.com)** |
+| 🪟 **Windows (64-bit)** | `v0.3.0` | 👉 **[Download ArtiReiBrowserSetup.exe (74.7 MB)](https://github.com/ReiCiK/ArtiRei-Browser/releases/)** |
